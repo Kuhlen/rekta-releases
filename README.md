@@ -1,41 +1,41 @@
-# Rekta — Unduh Aplikasi
+# Rekta
 
-Aplikasi Android Rekta untuk staf dan admin. Halaman ini hanya berisi file instalasi (APK).
+Aplikasi Android Rekta untuk staf dan admin. Repo ini hanya berisi file APK untuk instalasi.
 
-## Unduh versi terbaru
+## Unduh
 
-**[Unduh di halaman Releases → versi terbaru](https://github.com/Kuhlen/rekta-releases/releases/latest)**
+Versi terbaru ada di halaman [Releases](https://github.com/Kuhlen/rekta-releases/releases/latest).
+Buka bagian Assets, lalu unduh file `rekta-<versi>.apk`.
 
-Di halaman itu, buka bagian **Assets** lalu ketuk file `rekta-<versi>.apk`.
-Versi bertanda **Pre-release** adalah versi beta untuk uji coba.
+Versi dengan label Pre-release adalah versi beta untuk uji coba.
 
-## Cara instal
+## Instal
 
-1. Buka link di atas dari HP Android, lalu unduh file `rekta-<versi>.apk`.
-2. Buka file yang sudah diunduh (dari notifikasi unduhan atau aplikasi **Files** → **Download**).
-3. Jika muncul peringatan, izinkan **Instal aplikasi tidak dikenal** untuk aplikasi yang
-   membuka file (browser atau Files), lalu kembali dan ketuk **Instal**.
-4. Buka **Rekta** dan masuk dengan akun yang diberikan Administrator.
-5. Saat diminta, izinkan akses **Kamera** dan **Lokasi** (dipakai untuk absensi dan foto
-   laporan).
+1. Buka link Releases di atas dari HP Android, lalu unduh file APK.
+2. Buka file tersebut dari notifikasi unduhan atau dari aplikasi Files, folder Download.
+3. Kalau muncul peringatan, izinkan "Instal aplikasi tidak dikenal" untuk browser atau
+   Files, lalu ketuk Instal.
+4. Buka Rekta dan masuk dengan akun dari Administrator.
+5. Izinkan akses Kamera dan Lokasi saat diminta. Keduanya dipakai untuk absensi dan foto
+   laporan.
 
-Syarat: Android 8.0 atau lebih baru, HP 64-bit (hampir semua HP sejak 2019).
+Minimal Android 8.0 dan HP 64-bit.
 
-## Cara update
+## Update
 
-Unduh versi terbaru dari link yang sama lalu instal di atas aplikasi yang sudah ada. Data
-dan login tetap tersimpan.
+Unduh versi terbaru dari link yang sama, lalu instal di atas aplikasi yang sudah ada. Data
+dan login tidak hilang.
 
-Jika muncul pesan **"Aplikasi perlu diperbarui. Unduh versi terbaru."** di aplikasi, ikuti
-langkah ini.
+Kalau aplikasi menampilkan pesan "Aplikasi perlu diperbarui. Unduh versi terbaru.", lakukan
+langkah di atas.
 
-## Masalah umum
+## Kendala
 
-- **"Aplikasi tidak terinstal" / konflik paket:** HP masih memakai versi uji lama dengan
-  tanda tangan berbeda. Hapus aplikasi Rekta yang lama, lalu instal ulang.
-- **Tidak bisa masuk / "Gagal terhubung ke server":** periksa koneksi internet, lalu coba lagi.
+- Aplikasi tidak bisa diinstal: biasanya HP masih memakai versi uji lama. Hapus dulu
+  aplikasi Rekta yang lama, lalu instal ulang.
+- Gagal terhubung ke server: cek koneksi internet, lalu coba lagi.
 
-## Laporan bug dan masukan
+## Bug dan masukan
 
-Kirim ke tim Rekta beserta: versi aplikasi (lihat nama file APK), langkah yang dilakukan,
-dan tangkapan layar jika ada.
+Kirim ke tim Rekta dengan menyertakan versi aplikasi (dari nama file APK), langkah yang
+dilakukan, dan screenshot kalau ada.
